@@ -1,0 +1,36 @@
+{
+  "name": "@digbijoylabs/systems-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Model Context Protocol (MCP) server for systems architects: ISO 8583 bitmap decoder, Field 39 lookup, COBOL COMP-3 unpacker, instant payment rails matrix, agentic loop budget estimator, and sovereign AI BOM chokepoint inspector.",
+  "type": "module",
+  "bin": {
+    "digbijoylabs-systems-mcp": "./src/server.mjs"
+  },
+  "main": "./src/tools.mjs",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "iso-8583",
+    "iso-20022",
+    "payments",
+    "cobol",
+    "comp-3",
+    "mainframe",
+    "ai-agents",
+    "systems-architecture"
+  ],
+  "author": "Digbijoy Labs <contact@digbijoylabs.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/digbijoylabs/systems-mcp.git"
+  },
+  "homepage": "https://digbijoylabs.com/reference/"
+}
